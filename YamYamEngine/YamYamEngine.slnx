@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Editor_Window/Editor_Window.vcxproj" Id="c705bdf8-7ee3-4dbb-998a-f5cb9f2bbbdc" />
+</Solution>
